@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms Assignment</title>
+</head>
+
+<body>
+
+    <h1>HTML Forms Assignment</h1>
+
+    <!-- Registration Form -->
+    <h2>Student Registration Form</h2>
+
+    <form action="LECTURER_URL_HERE" method="POST">
+
+        <!-- First Name -->
+        <label for="first_name">First Name:</label>
+        <input type="text" id="first_name" name="first_name" required>
+        <br><br>
+
+        <!-- Last Name -->
+        <label for="last_name">Last Name:</label>
+        <input type="text" id="last_name" name="last_name" required>
+        <br><br>
+
+        <!-- Gender -->
+        <label for="gender">Gender:</label>
+        <select id="gender" name="gender" required>
+            <option value="">Select Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Other">Other</option>
+        </select>
+        <br><br>
+
+        <!-- Date of Birth -->
+        <label for="date_of_birth">Date of Birth:</label>
+        <input type="date" id="date_of_birth" name="date_of_birth" required>
+        <br><br>
+
+        <!-- Email -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+
+        <!-- Submit Button -->
+        <button type="submit">Register</button>
+
+    </form>
+
+
+    <hr>
+
+    <!-- Search Form -->
+    <h2>Search Form</h2>
+
+    <form action="LECTURER_URL_HERE" method="GET">
+
+        <label for="search_name">Search Name:</label>
+        <input type="text" id="search_name" name="search_name"
+               placeholder="Enter name to search" required>
+
+        <button type="submit">Search</button>
+
+    </form>
+
+</body>
+
+</html>
